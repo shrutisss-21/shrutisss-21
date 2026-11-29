@@ -3,7 +3,7 @@
 **Biomedical Engineering M.S. (Thesis) student at UC Davis** working where **neuroscience, medical imaging, and AI** meet.
 
 - 🧠 **Now:** Graduate researcher in the Cyber-Human-Physical-Systems Lab (Dr. Kong & Dr. Oehrn), modeling how stimulation modulates beta-band LFP power to automate adaptive deep brain stimulation (Medtronic Percept) for Parkinson's patients
-- 🔬 **Before:** Computational Junior Specialist at the UC Davis MIND Institute, building the lab's HD-MEA electrophysiology pipeline (MATLAB → Python, 4x faster)
+- 🔬 **Before:** Computational Junior Specialist at the UC Davis MIND Institute, helping build the HD-MEA electrophysiology pipeline 
 - 🩻 **Medical imaging:** Clinical AI Evaluation Intern at Stanford AIMI (landmark annotation and evaluation for pediatric hip dysplasia detection)
 - 🏆 **Most Technical Hack**, UC Berkeley AI Hackathon 2026
 - 🎓 B.S. Brain & Behavioral Science, Purdue University
